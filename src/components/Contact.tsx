@@ -1,7 +1,9 @@
 import { useState, FormEvent } from 'react'
 import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle, Github, Linkedin } from 'lucide-react'
 
-const API_URL = 'http://localhost:5000/api/contact'
+// Local dev hits the local backend; set VITE_API_URL at build time once the
+// backend is deployed somewhere reachable from the internet (e.g. Render).
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api/contact'
 
 type Status = 'idle' | 'loading' | 'success' | 'error'
 interface FormState { name: string; email: string; subject: string; message: string }
