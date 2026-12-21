@@ -8,7 +8,15 @@ const app = express()
 const PORT = process.env.PORT || 5000
 
 // Middleware
-app.use(cors({ origin: ['http://localhost:5173', 'http://localhost:4173'] }))
+// CORS: allow local dev, the live GitHub Pages site, and any extra origins
+// provided via the CORS_ORIGIN env var (comma-separated).
+const corsOrigins = [
+  'http://localhost:5173',
+  'http://localhost:4173',
+  'https://jaykishore1031.github.io',
+  ...(process.env.CORS_ORIGIN || '').split(',').map((s) => s.trim()).filter(Boolean),
+]
+app.use(cors({ origin: corsOrigins }))
 app.use(express.json())
 
 // MongoDB connection - start the API only after the DB is reachable

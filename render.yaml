@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: portfolio-api
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      # Set this to your MongoDB Atlas connection string in the Render dashboard
+      # after the service is created (it is a secret - not stored in the repo).
+      - key: MONGO_URI
+        sync: false
