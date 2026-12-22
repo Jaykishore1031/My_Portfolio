@@ -28,6 +28,9 @@ jobs:
       - run: npm ci
 
       - run: npm run build
+        env:
+          # Public API base of the backend deployed on Render (no secrets here).
+          VITE_API_URL: https://my-portfolio-30jp.onrender.com/api/contact
 
       - uses: actions/configure-pages@v5
 

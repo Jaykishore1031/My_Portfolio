@@ -1,8 +1,9 @@
 import { useState, FormEvent } from 'react'
 import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle, Github, Linkedin } from 'lucide-react'
 
-// Local dev hits the local backend; set VITE_API_URL at build time once the
-// backend is deployed somewhere reachable from the internet (e.g. Render).
+// Form posts to the live Render backend by default; the GitHub Pages build
+// passes the same URL explicitly via VITE_API_URL (see deploy.yml). No secrets
+// live here - this is the public API endpoint only.
 const API_URL = import.meta.env.VITE_API_URL || 'https://my-portfolio-30jp.onrender.com/api/contact'
 
 type Status = 'idle' | 'loading' | 'success' | 'error'
@@ -18,6 +19,7 @@ export default function Contact() {
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault()
+    if (status === 'loading') return // block duplicate submissions
     setStatus('loading')
     setErrorMsg('')
 
