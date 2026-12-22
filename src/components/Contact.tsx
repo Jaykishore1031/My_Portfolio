@@ -3,7 +3,7 @@ import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle, Github, Linkedin }
 
 // Local dev hits the local backend; set VITE_API_URL at build time once the
 // backend is deployed somewhere reachable from the internet (e.g. Render).
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api/contact'
+const API_URL = import.meta.env.VITE_API_URL || 'https://my-portfolio-30jp.onrender.com/api/contact'
 
 type Status = 'idle' | 'loading' | 'success' | 'error'
 interface FormState { name: string; email: string; subject: string; message: string }
