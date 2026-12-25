@@ -62,47 +62,6 @@ app.post('/api/contact', async (req, res) => {
   }
 });
 
-// ── Admin: list all contact submissions ───────────────────────────────────────
-// Protected by a static token set in ADMIN_TOKEN env var on Render.
-// Usage: GET /api/admin/messages  with header  Authorization: Bearer <token>
-app.get('/api/admin/messages', async (req, res) => {
-  const token = (req.headers.authorization || '').replace('Bearer ', '').trim()
-  const adminToken = process.env.ADMIN_TOKEN
-
-  if (!adminToken) {
-    return res.status(500).json({ success: false, message: 'Admin token not configured on server.' })
-  }
-  if (!token || token !== adminToken) {
-    return res.status(401).json({ success: false, message: 'Unauthorized.' })
-  }
-
-  try {
-    const messages = await Contact.find({}).sort({ createdAt: -1 }).lean()
-    return res.json({ success: true, count: messages.length, messages })
-  } catch (err) {
-    console.error('Admin fetch error:', err.message)
-    return res.status(500).json({ success: false, message: 'Server error.' })
-  }
-})
-
-// ── Admin: delete a single message ────────────────────────────────────────────
-app.delete('/api/admin/messages/:id', async (req, res) => {
-  const token = (req.headers.authorization || '').replace('Bearer ', '').trim()
-  const adminToken = process.env.ADMIN_TOKEN
-
-  if (!adminToken || token !== adminToken) {
-    return res.status(401).json({ success: false, message: 'Unauthorized.' })
-  }
-
-  try {
-    await Contact.findByIdAndDelete(req.params.id)
-    return res.json({ success: true })
-  } catch (err) {
-    console.error('Admin delete error:', err.message)
-    return res.status(500).json({ success: false, message: 'Server error.' })
-  }
-})
-
 // MongoDB connection
 const MONGO_URI = process.env.MONGO_URI;
 

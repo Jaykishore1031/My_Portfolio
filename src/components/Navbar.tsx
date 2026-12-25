@@ -68,7 +68,13 @@ export default function Navbar() {
           ))}
         </ul>
 
-
+        <a
+          href="/Jayakumar_K_Resume.pdf"
+          download="Jayakumar_K_Resume.pdf"
+          className="hidden md:inline-flex items-center gap-2 px-4 py-2 bg-accent/10 border border-accent/30 text-accent-light text-sm font-semibold rounded-xl hover:bg-accent hover:text-white hover:border-accent transition-all duration-200"
+        >
+          Resume
+        </a>
 
         <button
           className="md:hidden w-9 h-9 flex items-center justify-center rounded-lg bg-slate-800/60 text-slate-400 hover:text-white transition-colors"
@@ -92,7 +98,13 @@ export default function Navbar() {
               {l.label}
             </button>
           ))}
-
+          <a
+            href="/Jayakumar_K_Resume.pdf"
+            download="Jayakumar_K_Resume.pdf"
+            className="mt-2 text-center px-4 py-2.5 bg-accent text-white text-sm font-semibold rounded-xl"
+          >
+            Download Resume
+          </a>
         </div>
       )}
     </header>
