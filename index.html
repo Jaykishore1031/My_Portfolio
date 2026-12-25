@@ -3,18 +3,6 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <script>
-      // Decode the redirect from 404.html back into browser history
-      (function(){
-        var p = window.location.search.slice(1);
-        if (p.indexOf('p=') === 0) {
-          var path = decodeURIComponent(p.slice(2));
-          // strip the repo base from the path
-          path = path.replace(/^My_Portfolio\/?/, '');
-          window.history.replaceState(null, null, '/' + 'My_Portfolio' + '/' + path);
-        }
-      })();
-    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Jayakumar K – Frontend Developer specializing in React.js, TypeScript, and modern UI development." />
     <title>Jayakumar K | Frontend Developer</title>

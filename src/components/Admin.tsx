@@ -92,7 +92,7 @@ function LoginScreen({ onLogin }: { onLogin: (token: string) => void }) {
         </form>
 
         <p className="text-center mt-4">
-          <a href="/My_Portfolio/" className="text-slate-500 text-sm hover:text-accent-light transition-colors">
+          <a href="#/" className="text-slate-500 text-sm hover:text-accent-light transition-colors">
             ← Back to portfolio
           </a>
         </p>
