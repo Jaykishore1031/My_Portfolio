@@ -138,7 +138,7 @@ export default function Hero() {
                 ))}
               </div>
               <div className="h-px flex-1 bg-gradient-to-r from-slate-700 to-transparent" />
-              <span className="text-slate-600 text-xs font-mono">3.5+ yrs exp</span>
+              <span className="text-slate-600 text-xs font-mono">4+ yrs exp</span>
             </div>
           </div>
 
@@ -175,7 +175,7 @@ export default function Hero() {
 
               {/* Floating stat cards */}
               <div className="absolute -left-8 top-1/4 bg-navy-800 border border-slate-700/60 rounded-2xl px-4 py-3 shadow-xl backdrop-blur-sm">
-                <p className="text-2xl font-extrabold gradient-text">3.5+</p>
+                <p className="text-2xl font-extrabold gradient-text">4+</p>
                 <p className="text-slate-400 text-xs">Years Exp.</p>
               </div>
               <div className="absolute -right-6 bottom-1/4 bg-navy-800 border border-slate-700/60 rounded-2xl px-4 py-3 shadow-xl backdrop-blur-sm">

@@ -74,7 +74,7 @@ export default function Experience() {
           Experience
         </h2>
         <p className="section-subheading" data-aos="fade-up" data-aos-delay="150">
-          3.5+ years delivering production-grade frontend across enterprise platforms.
+          4+ years delivering production-grade frontend across enterprise platforms.
         </p>
 
         <div className="relative">

@@ -1,7 +1,7 @@
 import { Code2, Layers, Zap, GraduationCap } from 'lucide-react'
 
 const stats = [
-  { value: '3.5+', label: 'Years Experience', icon: Zap, color: 'text-accent-light' },
+  { value: '4+', label: 'Years Experience', icon: Zap, color: 'text-accent-light' },
   { value: '4+', label: 'Projects Delivered', icon: Layers, color: 'text-teal-accent' },
   { value: '10+', label: 'Tech Stack', icon: Code2, color: 'text-violet-400' },
 ]
@@ -25,7 +25,7 @@ export default function About() {
 
             <div className="space-y-4 text-slate-400 text-base leading-relaxed" data-aos="fade-up" data-aos-delay="200">
               <p>
-                I'm a <span className="text-slate-200 font-medium">Frontend Developer</span> based in Chennai with 3.5+ years of hands-on experience building enterprise-grade web applications. I specialize in translating complex business requirements into clean, performant, and accessible user interfaces.
+                I'm a <span className="text-slate-200 font-medium">Frontend Developer</span> based in Chennai with 4+ years of hands-on experience building enterprise-grade web applications. I specialize in translating complex business requirements into clean, performant, and accessible user interfaces.
               </p>
               <p>
                 My core expertise lies in <span className="text-slate-200 font-medium">React.js</span> and <span className="text-slate-200 font-medium">TypeScript</span>, with deep experience in state management using <span className="text-slate-200 font-medium">Redux Toolkit</span>, building reusable component libraries, and integrating RESTful APIs seamlessly into frontend workflows.
